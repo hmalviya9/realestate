@@ -1,0 +1,163 @@
+[
+  {
+    "id": "q1",
+    "question": "What's your horizon?",
+    "dim": "horizon",
+    "options": [
+      {
+        "label": "Under 3 years",
+        "val": "short"
+      },
+      {
+        "label": "3-7 years",
+        "val": "medium"
+      },
+      {
+        "label": "7-15 years",
+        "val": "long"
+      },
+      {
+        "label": "Generational",
+        "val": "generational"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "Monthly outflow capacity for a new property?",
+    "dim": "ticket",
+    "options": [
+      {
+        "label": "₹25k–50k EMI",
+        "val": "entry"
+      },
+      {
+        "label": "₹50k–1.2L EMI",
+        "val": "mid"
+      },
+      {
+        "label": "₹1.2–3L EMI",
+        "val": "premium"
+      },
+      {
+        "label": "All-cash / ₹3L+",
+        "val": "ultra"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "If you had to pick, you'd rather buy:",
+    "dim": "philosophy",
+    "options": [
+      {
+        "label": "Something I can actually live in",
+        "val": "end_user"
+      },
+      {
+        "label": "Somewhere priced for upside",
+        "val": "growth"
+      },
+      {
+        "label": "Something that generates rent",
+        "val": "yield"
+      },
+      {
+        "label": "A bet on a theme playing out",
+        "val": "thematic"
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "Your view on Indian IT over the next 5 years?",
+    "dim": "it_view",
+    "options": [
+      {
+        "label": "Still the engine — buy the dip",
+        "val": "bull"
+      },
+      {
+        "label": "Resilient but won't lead",
+        "val": "neutral"
+      },
+      {
+        "label": "Structural correction coming",
+        "val": "bear"
+      },
+      {
+        "label": "AI will break labour arbitrage",
+        "val": "stress"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "What theme pulls you most?",
+    "dim": "theme",
+    "options": [
+      {
+        "label": "Data centers + digital infra",
+        "val": "DC"
+      },
+      {
+        "label": "Spiritual / religious corridors",
+        "val": "Spiritual"
+      },
+      {
+        "label": "Manufacturing + industrial corridors",
+        "val": "Manufacturing"
+      },
+      {
+        "label": "Creator / content migration",
+        "val": "Content"
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "Risk temperament?",
+    "dim": "risk",
+    "options": [
+      {
+        "label": "Capital preservation first",
+        "val": "conservative"
+      },
+      {
+        "label": "Balanced — grow without losing",
+        "val": "balanced"
+      },
+      {
+        "label": "Comfortable with volatility",
+        "val": "aggressive"
+      },
+      {
+        "label": "Asymmetric bets only",
+        "val": "asymmetric"
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "Geographic flexibility?",
+    "dim": "geography",
+    "options": [
+      {
+        "label": "My city or nothing",
+        "val": "local"
+      },
+      {
+        "label": "Tier 1 only",
+        "val": "t1"
+      },
+      {
+        "label": "Tier 1+2",
+        "val": "t12"
+      },
+      {
+        "label": "Anywhere the signal is",
+        "val": "open"
+      }
+    ]
+  }
+]

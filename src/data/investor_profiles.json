@@ -1,0 +1,101 @@
+[
+  {
+    "id": "infra_hawk",
+    "name": "The Infra Hawk",
+    "tagline": "Buys the expressway before the concrete sets.",
+    "description": "Horizon 5-10 years. Hunts micro-markets where a metro, expressway, or airport is 18-36 months from delivery — the sweet spot before broker WhatsApp groups catch on. Indifferent to cyclical noise. Tracks NHAI dashboards for fun.",
+    "match_tags": [
+      "Manufacturing",
+      "Mixed"
+    ],
+    "prefers": "infra_momentum",
+    "avoids": "credit_bubble_risk",
+    "signature_markets": [
+      19,
+      15,
+      2,
+      30,
+      9
+    ]
+  },
+  {
+    "id": "catalyst_surfer",
+    "name": "The Catalyst Surfer",
+    "tagline": "Rides thematic waves — spiritual, DC, semi.",
+    "description": "Horizon 3-7 years. Thinks in themes, not cities. Believes India is entering 4-5 structural re-ratings (data centers, spiritual economy, semiconductors, content migration) and wants to be early to each one.",
+    "match_tags": [
+      "DC",
+      "Spiritual",
+      "Content"
+    ],
+    "prefers": "new_economy_catalyst",
+    "avoids": "credit_bubble_risk",
+    "signature_markets": [
+      68,
+      3,
+      82,
+      70,
+      72
+    ]
+  },
+  {
+    "id": "income_seeker",
+    "name": "The Yield Architect",
+    "tagline": "Rental cashflow > capital appreciation.",
+    "description": "Horizon 7-15 years. Builds a portfolio of rental-yielding units in stable, high-employment micro-markets. Prioritises Grade-A office adjacency, tenant quality, and cap rates over headline CAGR. Watches occupancy like hawks.",
+    "match_tags": [
+      "GCC",
+      "Mixed",
+      "IT"
+    ],
+    "prefers": "employment_diversity",
+    "avoids": "credit_bubble_risk",
+    "signature_markets": [
+      40,
+      23,
+      1,
+      57,
+      24
+    ]
+  },
+  {
+    "id": "stress_skeptic",
+    "name": "The Stress Test Skeptic",
+    "tagline": "Fears IT loan bubble. Wants uncorrelated alpha.",
+    "description": "Horizon 5-10 years. Believes 25-35% of Indian IT roles will be absorbed by AI by 2030 and refuses to buy in IT-monoculture markets. Actively hedges into spiritual, manufacturing, and data-center catalysts.",
+    "match_tags": [
+      "Spiritual",
+      "Manufacturing",
+      "DC",
+      "Offline"
+    ],
+    "prefers": "new_economy_catalyst",
+    "avoids": "credit_bubble_risk",
+    "signature_markets": [
+      68,
+      52,
+      30,
+      40,
+      72
+    ]
+  },
+  {
+    "id": "end_user",
+    "name": "The Live-In Optimist",
+    "tagline": "Will live there. Appreciation is a bonus.",
+    "description": "Horizon 10+ years. Buying a primary residence, not a trade. Prioritises comfort, schools, commute, and livability over speculative upside. Wants to avoid overpaying at cycle tops.",
+    "match_tags": [
+      "GCC",
+      "Mixed"
+    ],
+    "prefers": "comfort_index",
+    "avoids": "credit_bubble_risk",
+    "signature_markets": [
+      47,
+      51,
+      61,
+      65,
+      57
+    ]
+  }
+]

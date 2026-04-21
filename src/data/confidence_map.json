@@ -1,0 +1,3856 @@
+{
+  "1": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "MMR micro-market avg Q4 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Knight Frank 2020-25 Thane band"
+    },
+    "infra_momentum": {
+      "src": "mmrda",
+      "conf": "interpolated",
+      "note": "Metro Line 4+5 operational, MTHL open Mar 2024"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "aqi_in",
+      "conf": "interpolated",
+      "note": "Mumbai metro avg AQI 65-98 moderate"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "maharera",
+      "conf": "interpolated",
+      "note": "Thane 50 ongoing + 50 lapsed projects in MahaRERA insolvency list"
+    }
+  },
+  "2": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Panvel Q4 2025 band ₹10-13K"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "pmo_niairport",
+      "conf": "measured",
+      "note": "NMIA phased open 2025-26, MTHL open"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "cbre_dc_2025",
+      "conf": "measured",
+      "note": "Navi Mumbai 810 MW operational DC capacity (53% India share)"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "3": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Navi Mumbai node H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "mmrda",
+      "conf": "measured",
+      "note": "Navi Mumbai Metro Line 1 operational; MTHL; NMIA adjacency"
+    },
+    "employment_diversity": {
+      "src": "jll_dc_2025",
+      "conf": "interpolated",
+      "note": "DC + IT mix, higher diversity than pure IT hubs"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "cbre_dc_2025",
+      "conf": "measured",
+      "note": "Blackstone-Panchshil 500 MW AI DC campus ₹20,000 Cr; Yotta, CtrlS, STT present"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "4": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "5": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "6": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "7": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "8": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "9": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Knight Frank Devanahalli band"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "KIA expansion, STRR construction, Suburban Rail Ph1 under exec"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "aqi_in",
+      "conf": "interpolated",
+      "note": "Bangalore AQI 106-110 moderate; Devanahalli outskirts cleaner"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "Boeing, Airbus MRO confirmed; aerospace cluster"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "10": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Sarjapur Rd H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "nasscom_2025",
+      "conf": "measured",
+      "note": "IT >60% of Sarjapur employment (Wipro, Accenture, GCCs)"
+    },
+    "comfort_index": {
+      "src": "ceew_water",
+      "conf": "measured",
+      "note": "Bangalore water stress, Sarjapur zone particularly affected"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "krera",
+      "conf": "interpolated",
+      "note": "Bangalore unsold inventory 58,900 units (~12mo overhang, ANAROCK Q2 25)"
+    }
+  },
+  "11": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Whitefield-ITPL H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bmrcl",
+      "conf": "measured",
+      "note": "Purple Line to Whitefield operational 2023"
+    },
+    "employment_diversity": {
+      "src": "nasscom_2025",
+      "conf": "measured",
+      "note": "IT heavy — EPIP, ITPL, TCS, Wipro, Accenture clusters"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "krera",
+      "conf": "interpolated",
+      "note": "Bangalore 12mo overhang; Whitefield skews slightly worse on investor-heavy stock"
+    }
+  },
+  "12": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "13": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "14": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "15": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Dwarka Expy H2 2025 (post-operational re-rating)"
+    },
+    "cagr_5y_pct": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "14% 5y CAGR on delivery re-rating"
+    },
+    "infra_momentum": {
+      "src": "nhai_pmu",
+      "conf": "measured",
+      "note": "Expressway operational Mar 2024; Metro ext under DPR"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "16": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "17": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "18": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "19": {
+    "price_psf_inr": {
+      "src": "kf_h1_2025",
+      "conf": "measured",
+      "note": "YEIDA plotted H1 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "kf_h1_2025",
+      "conf": "measured",
+      "note": "22% 5y CAGR (low base + airport catalyst)"
+    },
+    "infra_momentum": {
+      "src": "pmo_niairport",
+      "conf": "measured",
+      "note": "Noida Intl Airport Phase 1 inaugurated 28-Mar-2026 by PM"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "upriera",
+      "conf": "measured",
+      "note": "Film City + Toy City + MedTech Park all announced + 12M pax airport"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "20": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "21": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "22": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "23": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Kokapet-Neopolis H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Hyderabad +13% YoY avg, Kokapet ~18% 5y"
+    },
+    "infra_momentum": {
+      "src": "hmrl",
+      "conf": "measured",
+      "note": "Metro Ph2 DPR + ORR + RRR approved"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "cbre_dc_2025",
+      "conf": "measured",
+      "note": "CtrlS 612 MW Chandan Valley (2027-28), Microsoft DC, GCC hub"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "24": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Gachibowli-Fin District H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "nasscom_2025",
+      "conf": "measured",
+      "note": "IT heavy — Microsoft, Meta, Amazon, Google anchored"
+    },
+    "comfort_index": {
+      "src": "ceew_water",
+      "conf": "measured",
+      "note": "HYD AQI 122 + severe water stress"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "interpolated",
+      "note": "IT concentration + water stress + mature cycle"
+    }
+  },
+  "25": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "26": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "27": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "28": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "OMR H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "nasscom_2025",
+      "conf": "measured",
+      "note": "IT heavy — TCS, Infosys SEZs; pure IT concentration"
+    },
+    "comfort_index": {
+      "src": "tnrera",
+      "conf": "interpolated",
+      "note": "Pallikaranai wetland reclaim issues + flood risk"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "tnrera",
+      "conf": "interpolated",
+      "note": "Chennai sales +12% YoY but OMR IT-concentration risk elevated"
+    }
+  },
+  "29": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "30": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Sriperumbudur mfg zone"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "Manufacturing-led, diversified"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "Foxconn megafab, Apple iPhone belt, Hyundai, Samsung"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "31": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "32": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "33": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Hinjewadi Phase 1-3 H2 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "mmrda",
+      "conf": "measured",
+      "note": "Pune Metro Line 3 delayed multiple times"
+    },
+    "employment_diversity": {
+      "src": "nasscom_2025",
+      "conf": "measured",
+      "note": "IT heavy — Infosys, TCS, Wipro, Cognizant; >70% IT"
+    },
+    "comfort_index": {
+      "src": "ceew_water",
+      "conf": "measured",
+      "note": "Water stress + commute entropy"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "maharera",
+      "conf": "measured",
+      "note": "Pune 63 of 308 MahaRERA insolvency list + IT concentration"
+    }
+  },
+  "34": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "35": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "36": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "37": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "38": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "39": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "40": {
+    "price_psf_inr": {
+      "src": "kf_h1_2025",
+      "conf": "measured",
+      "note": "GIFT residential H1 2025"
+    },
+    "cagr_5y_pct": {
+      "src": "kf_h1_2025",
+      "conf": "measured",
+      "note": "~20% 5y on IFSC catalyst"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "BFSI + fintech + bullion + aviation (non-IT)"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "IFSC operational, bullion exchange, aircraft leasing"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "41": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "42": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "43": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "44": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "45": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "46": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "47": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Indore Super Corridor"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "cpcb_aqi",
+      "conf": "measured",
+      "note": "Cleanest city 7x; AQI better than T1 average"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "IT SEZ (TCS, Infosys); Smart City rank #1 seven times"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "48": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "49": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "50": {
+    "price_psf_inr": {
+      "src": "kf_h2_2025",
+      "conf": "measured",
+      "note": "Coimbatore TIDEL zone"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "Engineering + textile + IT mix"
+    },
+    "comfort_index": {
+      "src": "cpcb_aqi",
+      "conf": "measured",
+      "note": "Coimbatore AQI consistently in 'good' band"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "51": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "52": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "nhai_pmu",
+      "conf": "measured",
+      "note": "Samruddhi open Dec 2022; cargo hub operational"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "Samruddhi Mahamarg operational; MIHAN SEZ; AIIMS + IIM Nagpur"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "53": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "54": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "55": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "56": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "57": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "58": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "59": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "60": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "61": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "62": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "63": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "64": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "65": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "66": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "67": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "68": {
+    "price_psf_inr": {
+      "src": "kf_h1_2025",
+      "conf": "interpolated",
+      "note": "Ayodhya not in KF-8 but tracked in regional reports; ring road land"
+    },
+    "cagr_5y_pct": {
+      "src": "ayodhya_tourism",
+      "conf": "interpolated",
+      "note": "42% 5y derived from 2020 bhoomi pujan → 2026 consecration rally"
+    },
+    "infra_momentum": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "Airport operational ($175M Phase 1, 1M cap); Ram Van Gaman Path ₹4,403 cr; $10B makeover"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "ayodhya_tourism",
+      "conf": "measured",
+      "note": "H1 2025: 23.82 crore visitors vs 5.57 cr 2023; Jefferies projects 50-100M footfall; ₹18,000 cr economy by 2028"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Non-IT, non-credit-cycle; low LTV exposure"
+    }
+  },
+  "69": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "70": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "Ring road + metro DPR + Ganga cruise expansion"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "Kashi Vishwanath Corridor expanded; 70M+ annual footfall; cruise terminal"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "71": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "72": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "nhai_pmu",
+      "conf": "measured",
+      "note": "Indore-Ujjain 6-lane expressway under construction"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "Mahakal Lok expanded Phase 1 opened 2022; Simhastha 2028 prep"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "73": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "74": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "75": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "76": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "77": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "ibef",
+      "conf": "measured",
+      "note": "AP capital construction resumed 2024 after 5-year pause"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Speculative; governance/reversal risk"
+    }
+  },
+  "78": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "pib",
+      "conf": "measured",
+      "note": "Tata-PSMC semicon fab approved Feb 2024; DMIC anchor node"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Greenfield; builder defaults history; speculative"
+    }
+  },
+  "79": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "80": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "81": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  },
+  "82": {
+    "price_psf_inr": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "cagr_5y_pct": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "infra_momentum": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "employment_diversity": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "comfort_index": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "affordability_headroom": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "new_economy_catalyst": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "historical_base_rate": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    },
+    "credit_bubble_risk": {
+      "src": "bb_estimate",
+      "conf": "estimated",
+      "note": "Analyst estimate; upgrade to measured in next recalibration cycle"
+    }
+  }
+}

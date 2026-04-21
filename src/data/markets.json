@@ -22,7 +22,12 @@
     "top_infra_2": "MTHL (open)",
     "dominant_employer": "BFSI + GCC + Mfg",
     "catalyst_tag": "GCC",
-    "notes": "MTHL cut Navi Mumbai commute; metro 4/5 converging; affordability stretched but employer base diversified"
+    "notes": "MTHL cut Navi Mumbai commute; metro 4/5 converging; affordability stretched but employer base diversified",
+    "unsold_months": 18,
+    "lapsed_pct": 8,
+    "rera_note": "Thane has 100 of 308 flagged projects in MahaRERA insolvency list",
+    "confidence_band": 8.2,
+    "overall_confidence": "medium"
   },
   {
     "id": 2,
@@ -47,7 +52,12 @@
     "top_infra_2": "Virar-Alibaug MMC",
     "dominant_employer": "Aviation + DC + Logistics",
     "catalyst_tag": "DC",
-    "notes": "NMIA opens 2025-26; strongest MMR infra catalyst; DC cluster adjacency"
+    "notes": "NMIA opens 2025-26; strongest MMR infra catalyst; DC cluster adjacency",
+    "unsold_months": 22,
+    "lapsed_pct": 6,
+    "rera_note": "Panvel heavy launches post-NMIA; absorption slowing",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 3,
@@ -72,7 +82,12 @@
     "top_infra_2": "MTHL + NMIA",
     "dominant_employer": "DC + IT (Yotta, STT, Nxtra)",
     "catalyst_tag": "DC",
-    "notes": "India's #1 DC hub by capacity; hyperscaler expansion ongoing"
+    "notes": "India's #1 DC hub by capacity; hyperscaler expansion ongoing",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Navi Mumbai DC-driven demand tighter than MMR avg",
+    "confidence_band": 7.0,
+    "overall_confidence": "medium"
   },
   {
     "id": 4,
@@ -97,7 +112,12 @@
     "top_infra_2": "CSMT-Panvel 4th line",
     "dominant_employer": "Commuter + SME mfg",
     "catalyst_tag": "Mixed",
-    "notes": "Affordable MMR entry; civic load heavy; credit stretch moderate"
+    "notes": "Affordable MMR entry; civic load heavy; credit stretch moderate",
+    "unsold_months": 20,
+    "lapsed_pct": 9,
+    "rera_note": "Dombivli commuter stock; slower absorption",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 5,
@@ -122,7 +142,12 @@
     "top_infra_2": "Metro Line 12 (planned)",
     "dominant_employer": "Commuter + local trade",
     "catalyst_tag": "Mixed",
-    "notes": "Kalyan Growth Centre planned; deep affordability play"
+    "notes": "Kalyan Growth Centre planned; deep affordability play",
+    "unsold_months": 24,
+    "lapsed_pct": 11,
+    "rera_note": "Kalyan affordable-heavy; higher lapsed %",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 6,
@@ -147,7 +172,12 @@
     "top_infra_2": "Versova-Virar Sea Link",
     "dominant_employer": "SME + retail",
     "catalyst_tag": "Offline",
-    "notes": "Metro 9 unlocks commute; sea link long-dated"
+    "notes": "Metro 9 unlocks commute; sea link long-dated",
+    "unsold_months": 16,
+    "lapsed_pct": 5,
+    "rera_note": "Mira-Bhayandar metro catalyst improving",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 7,
@@ -172,7 +202,12 @@
     "top_infra_2": "Eastern Freeway",
     "dominant_employer": "BFSI + GCC + Media",
     "catalyst_tag": "GCC",
-    "notes": "Mature central MMR; upside capped by affordability"
+    "notes": "Mature central MMR; upside capped by affordability",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Chembur mature, tight supply",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 8,
@@ -197,7 +232,12 @@
     "top_infra_2": "Eastern Express upgrades",
     "dominant_employer": "IT + GCC (Hiranandani, L&T)",
     "catalyst_tag": "GCC",
-    "notes": "Premium mature; water/traffic stress; limited runway"
+    "notes": "Premium mature; water/traffic stress; limited runway",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Powai mature, limited new supply",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 9,
@@ -222,7 +262,12 @@
     "top_infra_2": "Suburban Rail Ph1",
     "dominant_employer": "Aerospace + Hardware",
     "catalyst_tag": "Manufacturing",
-    "notes": "KIA expansion + STRR + Boeing/Airbus MRO; strongest Blr infra alpha"
+    "notes": "KIA expansion + STRR + Boeing/Airbus MRO; strongest Blr infra alpha",
+    "unsold_months": 10,
+    "lapsed_pct": 3,
+    "rera_note": "Devanahalli tighter on airport corridor",
+    "confidence_band": 7.0,
+    "overall_confidence": "medium"
   },
   {
     "id": 10,
@@ -247,7 +292,12 @@
     "top_infra_2": "Sarjapur-Hebbal corridor",
     "dominant_employer": "IT heavy (Wipro, Accenture)",
     "catalyst_tag": "IT",
-    "notes": "Classic IT-bubble flag; hit hard in 30% IT cut scenario"
+    "notes": "Classic IT-bubble flag; hit hard in 30% IT cut scenario",
+    "unsold_months": 14,
+    "lapsed_pct": 5,
+    "rera_note": "Sarjapur IT-investor stock; moderate overhang",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 11,
@@ -272,7 +322,12 @@
     "top_infra_2": "Peripheral Ring Road",
     "dominant_employer": "IT heavy (ITPL, EPIP)",
     "catalyst_tag": "IT",
-    "notes": "Mature IT, priced-in; downside risk elevated under stress"
+    "notes": "Mature IT, priced-in; downside risk elevated under stress",
+    "unsold_months": 15,
+    "lapsed_pct": 6,
+    "rera_note": "Whitefield mature; IT-heavy investor exposure",
+    "confidence_band": 7.0,
+    "overall_confidence": "medium"
   },
   {
     "id": 12,
@@ -297,7 +352,12 @@
     "top_infra_2": "Bellary Rd widening",
     "dominant_employer": "Mixed GCC + Logistics",
     "catalyst_tag": "GCC",
-    "notes": "Lesser-known alpha; metro coming; airport corridor"
+    "notes": "Lesser-known alpha; metro coming; airport corridor",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Hennur corridor absorbing well",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 13,
@@ -322,7 +382,12 @@
     "top_infra_2": "NICE Road",
     "dominant_employer": "Mixed SME + IT spillover",
     "catalyst_tag": "Mixed",
-    "notes": "Metro open; southern comfort rising"
+    "notes": "Metro open; southern comfort rising",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Kanakapura south Bangalore, end-user heavy",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 14,
@@ -347,7 +412,12 @@
     "top_infra_2": "Hosur Expressway",
     "dominant_employer": "IT heavy (Infosys, Wipro)",
     "catalyst_tag": "IT",
-    "notes": "Priced for IT cycle that's peaking; trap zone"
+    "notes": "Priced for IT cycle that's peaking; trap zone",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "E-City Ph2 IT-investor exposure",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 15,
@@ -372,7 +442,12 @@
     "top_infra_2": "Metro ext (planned)",
     "dominant_employer": "GCC + BFSI + MNC HQs",
     "catalyst_tag": "GCC",
-    "notes": "Expressway operational; strong GCC catchment; supply heavy"
+    "notes": "Expressway operational; strong GCC catchment; supply heavy",
+    "unsold_months": 20,
+    "lapsed_pct": 7,
+    "rera_note": "Dwarka Expy post-delivery supply bloat",
+    "confidence_band": 9.0,
+    "overall_confidence": "medium"
   },
   {
     "id": 16,
@@ -397,7 +472,12 @@
     "top_infra_2": "SPR",
     "dominant_employer": "Mixed GCC + auto",
     "catalyst_tag": "Mixed",
-    "notes": "Good affordability vs Golf Course; GCC spillover"
+    "notes": "Good affordability vs Golf Course; GCC spillover",
+    "unsold_months": 16,
+    "lapsed_pct": 5,
+    "rera_note": "New Gurgaon moderate",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 17,
@@ -422,7 +502,12 @@
     "top_infra_2": "Delhi-Mumbai Expy spur",
     "dominant_employer": "Auto + mfg + logistics",
     "catalyst_tag": "Manufacturing",
-    "notes": "Expressway-led; Maruti Kharkhoda catalyst"
+    "notes": "Expressway-led; Maruti Kharkhoda catalyst",
+    "unsold_months": 18,
+    "lapsed_pct": 6,
+    "rera_note": "Sohna expressway-led speculation",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 18,
@@ -447,7 +532,12 @@
     "top_infra_2": "Jewar link road",
     "dominant_employer": "IT + Samsung + Corp HQs",
     "catalyst_tag": "Mixed",
-    "notes": "Jewar proximity premium; sports city tax cloud clearing"
+    "notes": "Jewar proximity premium; sports city tax cloud clearing",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Noida Expy mature, Jewar-proximity premium",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 19,
@@ -472,7 +562,12 @@
     "top_infra_2": "Film City + MedTech Park",
     "dominant_employer": "Aviation + Mfg + Film",
     "catalyst_tag": "Manufacturing",
-    "notes": "Highest infra momentum in NCR; Film City, Toy City catalysts"
+    "notes": "Highest infra momentum in NCR; Film City, Toy City catalysts",
+    "unsold_months": 28,
+    "lapsed_pct": 8,
+    "rera_note": "YEIDA speculative; plotted dominant; high overhang but low entry",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 20,
@@ -497,7 +592,12 @@
     "top_infra_2": "Eastern Peripheral Expy",
     "dominant_employer": "Mixed mfg + IT backoffice",
     "catalyst_tag": "Mixed",
-    "notes": "Affordable NCR; completion risk history but maturing"
+    "notes": "Affordable NCR; completion risk history but maturing",
+    "unsold_months": 17,
+    "lapsed_pct": 6,
+    "rera_note": "Gr Noida West legacy completion risk",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 21,
@@ -522,7 +622,12 @@
     "top_infra_2": "Eastern Peripheral Expy",
     "dominant_employer": "Commuter + SME + retail",
     "catalyst_tag": "Mixed",
-    "notes": "RRTS open is sleeper catalyst; AQI poor"
+    "notes": "RRTS open is sleeper catalyst; AQI poor",
+    "unsold_months": 22,
+    "lapsed_pct": 10,
+    "rera_note": "Ghaziabad mixed stock; higher lapsed",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 22,
@@ -547,7 +652,12 @@
     "top_infra_2": "Metro ext (planned)",
     "dominant_employer": "Mfg + IT + logistics",
     "catalyst_tag": "Manufacturing",
-    "notes": "DMIC adjacency; quieter alpha"
+    "notes": "DMIC adjacency; quieter alpha",
+    "unsold_months": 19,
+    "lapsed_pct": 8,
+    "rera_note": "Faridabad DMIC adjacency; slow absorption",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 23,
@@ -572,7 +682,12 @@
     "top_infra_2": "Metro Ph2",
     "dominant_employer": "BFSI + GCC + DC (Microsoft, Amazon)",
     "catalyst_tag": "GCC",
-    "notes": "Neopolis auctions; financial district; DC + GCC combo"
+    "notes": "Neopolis auctions; financial district; DC + GCC combo",
+    "unsold_months": 11,
+    "lapsed_pct": 2,
+    "rera_note": "Kokapet premium + financial district; tight",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 24,
@@ -597,7 +712,12 @@
     "top_infra_2": "Metro Blue Line",
     "dominant_employer": "IT heavy (Microsoft, Facebook, Amazon)",
     "catalyst_tag": "IT",
-    "notes": "Mature IT; stress-test vulnerable; water stress"
+    "notes": "Mature IT; stress-test vulnerable; water stress",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Gachibowli mature; IT-investor stock",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 25,
@@ -622,7 +742,12 @@
     "top_infra_2": "Outer Ring Road",
     "dominant_employer": "Aviation + Pharma + Logistics",
     "catalyst_tag": "Manufacturing",
-    "notes": "Airport expansion + pharma cluster (Genome Valley adjacency)"
+    "notes": "Airport expansion + pharma cluster (Genome Valley adjacency)",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Shamshabad airport+pharma balanced",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 26,
@@ -647,7 +772,12 @@
     "top_infra_2": "Regional Ring Road",
     "dominant_employer": "Mixed mfg + SME + IT",
     "catalyst_tag": "Mixed",
-    "notes": "North Hyderabad alpha; affordable + infra coming"
+    "notes": "North Hyderabad alpha; affordable + infra coming",
+    "unsold_months": 15,
+    "lapsed_pct": 5,
+    "rera_note": "Kompally north, absorbing",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 27,
@@ -672,7 +802,12 @@
     "top_infra_2": "ORR",
     "dominant_employer": "BFSI + GCC + Retail",
     "catalyst_tag": "Mixed",
-    "notes": "Mature east; metro connectivity; mid-affordability"
+    "notes": "Mature east; metro connectivity; mid-affordability",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "LB Nagar east, mature",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 28,
@@ -697,7 +832,12 @@
     "top_infra_2": "ECR widening",
     "dominant_employer": "IT heavy (SEZs, TCS, Infosys)",
     "catalyst_tag": "IT",
-    "notes": "Severe IT concentration; flood + water stress; bubble flag"
+    "notes": "Severe IT concentration; flood + water stress; bubble flag",
+    "unsold_months": 14,
+    "lapsed_pct": 5,
+    "rera_note": "OMR mature IT; moderate overhang",
+    "confidence_band": 8.3,
+    "overall_confidence": "medium"
   },
   {
     "id": 29,
@@ -722,7 +862,12 @@
     "top_infra_2": "NH-48 widening",
     "dominant_employer": "Mixed IT + Auto + Retail",
     "catalyst_tag": "Mixed",
-    "notes": "Metro Ph2 under construction; Porur wetland reclaim concerns"
+    "notes": "Metro Ph2 under construction; Porur wetland reclaim concerns",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Porur metro-coming; tightening",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 30,
@@ -747,7 +892,12 @@
     "top_infra_2": "Parandur airport (planned)",
     "dominant_employer": "Mfg heavy (Foxconn, Hyundai, Samsung)",
     "catalyst_tag": "Manufacturing",
-    "notes": "Apple iPhone belt; Foxconn megafab; export hub"
+    "notes": "Apple iPhone belt; Foxconn megafab; export hub",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Sriperumbudur mfg-driven, end-user heavy",
+    "confidence_band": 8.6,
+    "overall_confidence": "medium"
   },
   {
     "id": 31,
@@ -772,7 +922,12 @@
     "top_infra_2": "Grand Southern Trunk",
     "dominant_employer": "Mixed aviation + SME",
     "catalyst_tag": "Mixed",
-    "notes": "Metro coming; airport proximity; mature catchment"
+    "notes": "Metro coming; airport proximity; mature catchment",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Pallavaram airport-corridor, mature",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 32,
@@ -797,7 +952,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Mfg + SME + defence",
     "catalyst_tag": "Manufacturing",
-    "notes": "Ambattur estate; ordnance factory; underrated alpha"
+    "notes": "Ambattur estate; ordnance factory; underrated alpha",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "Avadi defence+mfg, steady",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 33,
@@ -822,7 +982,12 @@
     "top_infra_2": "Chandni Chowk flyover",
     "dominant_employer": "IT heavy (Infosys, TCS, Wipro, Cognizant)",
     "catalyst_tag": "IT",
-    "notes": "Archetypal IT-bubble flag; poster child for stress scenario"
+    "notes": "Archetypal IT-bubble flag; poster child for stress scenario",
+    "unsold_months": 19,
+    "lapsed_pct": 8,
+    "rera_note": "Hinjewadi IT investor stock + Pune 63/308 insolvency flag",
+    "confidence_band": 5.4,
+    "overall_confidence": "high"
   },
   {
     "id": 34,
@@ -847,7 +1012,12 @@
     "top_infra_2": "Kharadi-Wagholi metro ext",
     "dominant_employer": "Mixed IT + mfg + SME",
     "catalyst_tag": "Mixed",
-    "notes": "Ring road catalyst; affordability runway; underrated"
+    "notes": "Ring road catalyst; affordability runway; underrated",
+    "unsold_months": 15,
+    "lapsed_pct": 5,
+    "rera_note": "Wagholi ring-road catalyst reducing overhang",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 35,
@@ -872,7 +1042,12 @@
     "top_infra_2": "Pune Ring Road",
     "dominant_employer": "Mixed IT + GCC + retail",
     "catalyst_tag": "Mixed",
-    "notes": "Magarpatta mature; Hadapsar expanding"
+    "notes": "Magarpatta mature; Hadapsar expanding",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "Hadapsar-Magarpatta mature",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 36,
@@ -897,7 +1072,12 @@
     "top_infra_2": "Metro ext",
     "dominant_employer": "IT + GCC (Eaton, Honeywell)",
     "catalyst_tag": "Mixed",
-    "notes": "EON IT park; GCC tenancy; stretched but still growing"
+    "notes": "EON IT park; GCC tenancy; stretched but still growing",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Kharadi EON catchment",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 37,
@@ -922,7 +1102,12 @@
     "top_infra_2": "Mumbai-Pune Expy access",
     "dominant_employer": "Mixed IT + BFSI",
     "catalyst_tag": "Mixed",
-    "notes": "Premium NW Pune; IT-adjacent; stretched"
+    "notes": "Premium NW Pune; IT-adjacent; stretched",
+    "unsold_months": 13,
+    "lapsed_pct": 3,
+    "rera_note": "Baner premium NW Pune",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 38,
@@ -947,7 +1132,12 @@
     "top_infra_2": "Ahmedabad-Dholera Expy",
     "dominant_employer": "BFSI + GCC + Textile",
     "catalyst_tag": "GCC",
-    "notes": "Metro open; business hub; diversified"
+    "notes": "Metro open; business hub; diversified",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "SG Highway mature BFSI catchment",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 39,
@@ -972,7 +1162,12 @@
     "top_infra_2": "SP Ring Road",
     "dominant_employer": "Mixed BFSI + SME",
     "catalyst_tag": "Mixed",
-    "notes": "Affordable GJ alpha; metro + ring road"
+    "notes": "Affordable GJ alpha; metro + ring road",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "Shela affordable; end-user heavy",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 40,
@@ -997,7 +1192,12 @@
     "top_infra_2": "Ahmedabad-Gandhinagar Metro",
     "dominant_employer": "IFSC + BFSI + Fintech",
     "catalyst_tag": "GCC",
-    "notes": "IFSC + bullion exchange; strongest T1 financial catalyst"
+    "notes": "IFSC + bullion exchange; strongest T1 financial catalyst",
+    "unsold_months": 8,
+    "lapsed_pct": 1,
+    "rera_note": "GIFT IFSC tight supply; limited inventory",
+    "confidence_band": 8.6,
+    "overall_confidence": "medium"
   },
   {
     "id": 41,
@@ -1022,7 +1222,12 @@
     "top_infra_2": "New Town Action Area",
     "dominant_employer": "IT + GCC + ITES",
     "catalyst_tag": "Mixed",
-    "notes": "Mature IT/GCC; metro connecting; slower growth"
+    "notes": "Mature IT/GCC; metro connecting; slower growth",
+    "unsold_months": 18,
+    "lapsed_pct": 7,
+    "rera_note": "New Town supply overhang",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 42,
@@ -1047,7 +1252,12 @@
     "top_infra_2": "EM Bypass widening",
     "dominant_employer": "Commuter + education",
     "catalyst_tag": "Mixed",
-    "notes": "Metro extension under construction; affordable"
+    "notes": "Metro extension under construction; affordable",
+    "unsold_months": 20,
+    "lapsed_pct": 8,
+    "rera_note": "Joka metro-coming but slow absorption",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 43,
@@ -1072,7 +1282,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Mixed tourism + BFSI + IT",
     "catalyst_tag": "Spiritual",
-    "notes": "Tourism corridor; metro expanding; stable"
+    "notes": "Tourism corridor; metro expanding; stable",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Jaipur Mansarovar mature",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 44,
@@ -1097,7 +1312,12 @@
     "top_infra_2": "Mahindra SEZ",
     "dominant_employer": "Mixed SME + mfg + tourism",
     "catalyst_tag": "Manufacturing",
-    "notes": "DMIC belt; expressway; Mahindra World City"
+    "notes": "DMIC belt; expressway; Mahindra World City",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Jaipur Ajmer Rd DMIC corridor",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 45,
@@ -1122,7 +1342,12 @@
     "top_infra_2": "Kisan Path",
     "dominant_employer": "Govt + BFSI + retail",
     "catalyst_tag": "Mixed",
-    "notes": "Capital premium; metro open; stable"
+    "notes": "Capital premium; metro open; stable",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Lucknow Gomti Nagar capital premium",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 46,
@@ -1147,7 +1372,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Defence + mfg + logistics",
     "catalyst_tag": "Manufacturing",
-    "notes": "UP Defence Corridor anchor; expressway hub"
+    "notes": "UP Defence Corridor anchor; expressway hub",
+    "unsold_months": 15,
+    "lapsed_pct": 5,
+    "rera_note": "Lucknow Sultanpur Rd new corridor",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 47,
@@ -1172,7 +1402,12 @@
     "top_infra_2": "Western Ring Road",
     "dominant_employer": "Mixed BFSI + IT + retail",
     "catalyst_tag": "Mixed",
-    "notes": "Cleanest city 7x; metro + ring road; diversified"
+    "notes": "Cleanest city 7x; metro + ring road; diversified",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Indore Vijay Nagar tight",
+    "confidence_band": 8.6,
+    "overall_confidence": "medium"
   },
   {
     "id": 48,
@@ -1197,7 +1432,12 @@
     "top_infra_2": "Metro Ph1",
     "dominant_employer": "IT SEZ + Mfg + BFSI",
     "catalyst_tag": "Mixed",
-    "notes": "TCS/Infosys campuses; IT SEZ; strong T2 alpha"
+    "notes": "TCS/Infosys campuses; IT SEZ; strong T2 alpha",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Indore Super Corridor IT SEZ demand",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 49,
@@ -1222,7 +1462,12 @@
     "top_infra_2": "Diamond Bourse link",
     "dominant_employer": "Diamond + Textile + SME",
     "catalyst_tag": "Offline",
-    "notes": "Diamond Bourse (world's largest); Surat Diamond ecosystem"
+    "notes": "Diamond Bourse (world's largest); Surat Diamond ecosystem",
+    "unsold_months": 9,
+    "lapsed_pct": 2,
+    "rera_note": "Surat Vesu diamond bourse demand; tight",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 50,
@@ -1247,7 +1492,12 @@
     "top_infra_2": "Surat-Chennai Expy",
     "dominant_employer": "Diamond + SME + retail",
     "catalyst_tag": "Offline",
-    "notes": "Affordable Surat; diamond cluster edge"
+    "notes": "Affordable Surat; diamond cluster edge",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Surat Adajan mature",
+    "confidence_band": 8.6,
+    "overall_confidence": "medium"
   },
   {
     "id": 51,
@@ -1272,7 +1522,12 @@
     "top_infra_2": "Avinashi Rd widening",
     "dominant_employer": "Mixed IT + mfg + textile",
     "catalyst_tag": "Manufacturing",
-    "notes": "TIDEL Park; engineering hub; strong fundamentals"
+    "notes": "TIDEL Park; engineering hub; strong fundamentals",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Coimbatore Saravanampatti engineering hub, tight",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 52,
@@ -1297,7 +1552,12 @@
     "top_infra_2": "NH-544",
     "dominant_employer": "Education + mfg + SME",
     "catalyst_tag": "Mixed",
-    "notes": "University belt; cleanest air in TN; underrated"
+    "notes": "University belt; cleanest air in TN; underrated",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Coimbatore Vadavalli education belt",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 53,
@@ -1322,7 +1582,12 @@
     "top_infra_2": "Samruddhi Expy (open)",
     "dominant_employer": "Aviation + Mfg + IT SEZ",
     "catalyst_tag": "Manufacturing",
-    "notes": "Samruddhi opened; cargo hub; AIIMS + IIM"
+    "notes": "Samruddhi opened; cargo hub; AIIMS + IIM",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "Nagpur MIHAN cargo+SEZ absorbing",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 54,
@@ -1347,7 +1612,12 @@
     "top_infra_2": "Nagpur Metro Ph2",
     "dominant_employer": "Mixed logistics + mfg",
     "catalyst_tag": "Manufacturing",
-    "notes": "Expressway link; logistics hub"
+    "notes": "Expressway link; logistics hub",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Nagpur Wardha Rd expy-led",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 55,
@@ -1372,7 +1642,12 @@
     "top_infra_2": "AP Capital Region",
     "dominant_employer": "IT + Port + Pharma",
     "catalyst_tag": "Mixed",
-    "notes": "AP new capital speculation; IT corridor; pharma"
+    "notes": "AP new capital speculation; IT corridor; pharma",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Vizag Madhurawada IT corridor",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 56,
@@ -1397,7 +1672,12 @@
     "top_infra_2": "Vizag-Chennai Expy",
     "dominant_employer": "IT + Tourism + GCC",
     "catalyst_tag": "Mixed",
-    "notes": "Beach + IT; executive capital buzz"
+    "notes": "Beach + IT; executive capital buzz",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Vizag Rushikonda beach+IT",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 57,
@@ -1422,7 +1702,12 @@
     "top_infra_2": "Kochi-Bangalore Ind Corridor",
     "dominant_employer": "IT + GCC + Port",
     "catalyst_tag": "Mixed",
-    "notes": "Metro open; InfoPark; quality-of-life premium"
+    "notes": "Metro open; InfoPark; quality-of-life premium",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Kochi Kakkanad InfoPark demand",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 58,
@@ -1447,7 +1732,12 @@
     "top_infra_2": "NH-544",
     "dominant_employer": "Aviation + SME + logistics",
     "catalyst_tag": "Mixed",
-    "notes": "Airport corridor; metro terminal; stable"
+    "notes": "Airport corridor; metro terminal; stable",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Kochi Aluva airport corridor",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 59,
@@ -1472,7 +1762,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "IT + Education + Govt",
     "catalyst_tag": "Mixed",
-    "notes": "Infocity; KIIT belt; Ring Road + metro catalyst"
+    "notes": "Infocity; KIIT belt; Ring Road + metro catalyst",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Bhubaneswar Patia KIIT belt",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 60,
@@ -1497,7 +1792,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Govt + BFSI + Education",
     "catalyst_tag": "Mixed",
-    "notes": "Mature central; metro coming"
+    "notes": "Mature central; metro coming",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Bhubaneswar Jaydev Vihar mature",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 61,
@@ -1522,7 +1822,12 @@
     "top_infra_2": "IT City",
     "dominant_employer": "IT + Pharma + Education",
     "catalyst_tag": "Mixed",
-    "notes": "IT City Mohali; ISB; clean air premium"
+    "notes": "IT City Mohali; ISB; clean air premium",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Mohali Sec 82 IT City",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 62,
@@ -1547,7 +1852,12 @@
     "top_infra_2": "Amb-Kotputli Expy",
     "dominant_employer": "Mixed SME + retail + logistics",
     "catalyst_tag": "Mixed",
-    "notes": "Zirakpur airport link; affordability"
+    "notes": "Zirakpur airport link; affordability",
+    "unsold_months": 12,
+    "lapsed_pct": 3,
+    "rera_note": "Zirakpur commuter belt",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 63,
@@ -1572,7 +1882,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Govt + Education + Health",
     "catalyst_tag": "Mixed",
-    "notes": "AIIMS + govt hub; lakes premium"
+    "notes": "AIIMS + govt hub; lakes premium",
+    "unsold_months": 13,
+    "lapsed_pct": 4,
+    "rera_note": "Bhopal Kolar AIIMS corridor",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 64,
@@ -1597,7 +1912,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Mixed SME + education",
     "catalyst_tag": "Mixed",
-    "notes": "Affordable; corridor connectivity"
+    "notes": "Affordable; corridor connectivity",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Bhopal Bawadiya Kalan new corridor",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 65,
@@ -1622,7 +1942,12 @@
     "top_infra_2": "Atal Setu + coastal road",
     "dominant_employer": "Tourism + Hospitality + Remote work",
     "catalyst_tag": "Content",
-    "notes": "Mopa airport; content/remote-worker migration; premium lifestyle"
+    "notes": "Mopa airport; content/remote-worker migration; premium lifestyle",
+    "unsold_months": 8,
+    "lapsed_pct": 1,
+    "rera_note": "North Goa Porvorim tight; premium demand",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 66,
@@ -1647,7 +1972,12 @@
     "top_infra_2": "NH-66",
     "dominant_employer": "Port + Refinery + Education",
     "catalyst_tag": "Mixed",
-    "notes": "Port + NITK + affordable coastal"
+    "notes": "Port + NITK + affordable coastal",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Mangalore Surathkal port+education",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 67,
@@ -1672,7 +2002,12 @@
     "top_infra_2": "Vizhinjam Port link",
     "dominant_employer": "IT heavy + Govt",
     "catalyst_tag": "IT",
-    "notes": "Technopark IT-dependent; Vizhinjam port catalyst"
+    "notes": "Technopark IT-dependent; Vizhinjam port catalyst",
+    "unsold_months": 12,
+    "lapsed_pct": 4,
+    "rera_note": "Trivandrum Technopark IT-dependent",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 68,
@@ -1697,7 +2032,12 @@
     "top_infra_2": "Ring Road + Ram Path",
     "dominant_employer": "Tourism + Hospitality + Construction",
     "catalyst_tag": "Spiritual",
-    "notes": "Ram Mandir consecrated Jan 2024; airport open; 2x tourism by 2028 projection"
+    "notes": "Ram Mandir consecrated Jan 2024; airport open; 2x tourism by 2028 projection",
+    "unsold_months": 9,
+    "lapsed_pct": 2,
+    "rera_note": "Ayodhya Ram Mandir zone tight; hospitality supply 18-24mo behind demand",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 69,
@@ -1722,7 +2062,12 @@
     "top_infra_2": "NH-27 widening",
     "dominant_employer": "Tourism + SME + logistics",
     "catalyst_tag": "Spiritual",
-    "notes": "Outer ring; affordable entry into Ayodhya thesis"
+    "notes": "Outer ring; affordable entry into Ayodhya thesis",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Ayodhya outer highway absorbing",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 70,
@@ -1747,7 +2092,12 @@
     "top_infra_2": "Varanasi Ring Road",
     "dominant_employer": "Tourism + Spiritual + Education",
     "catalyst_tag": "Spiritual",
-    "notes": "Vishwanath Corridor; 70M+ annual footfall; cruise terminal"
+    "notes": "Vishwanath Corridor; 70M+ annual footfall; cruise terminal",
+    "unsold_months": 10,
+    "lapsed_pct": 3,
+    "rera_note": "Varanasi Kashi corridor; tight in premium",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 71,
@@ -1772,7 +2122,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Tourism + Education + Govt",
     "catalyst_tag": "Spiritual",
-    "notes": "Ghat-side premium; BHU anchor"
+    "notes": "Ghat-side premium; BHU anchor",
+    "unsold_months": 12,
+    "lapsed_pct": 4,
+    "rera_note": "Varanasi BHU-Assi ghat side",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 72,
@@ -1797,7 +2152,12 @@
     "top_infra_2": "Indore-Ujjain Expy",
     "dominant_employer": "Tourism + Spiritual + SME",
     "catalyst_tag": "Spiritual",
-    "notes": "Mahakal Lok transformed footfall; Simhastha 2028 prep"
+    "notes": "Mahakal Lok transformed footfall; Simhastha 2028 prep",
+    "unsold_months": 9,
+    "lapsed_pct": 2,
+    "rera_note": "Ujjain Mahakal corridor; Simhastha 2028 prep",
+    "confidence_band": 7.8,
+    "overall_confidence": "medium"
   },
   {
     "id": 73,
@@ -1822,7 +2182,12 @@
     "top_infra_2": "Chennai-Bangalore Expy",
     "dominant_employer": "Spiritual + IT + Electronics",
     "catalyst_tag": "Spiritual",
-    "notes": "TTD anchor; electronics manufacturing (Foxconn, Kia adjacency)"
+    "notes": "TTD anchor; electronics manufacturing (Foxconn, Kia adjacency)",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Tirupati balanced (spiritual + electronics mfg)",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 74,
@@ -1847,7 +2212,12 @@
     "top_infra_2": "Samruddhi Expy access",
     "dominant_employer": "Tourism + Spiritual + Hospitality",
     "catalyst_tag": "Spiritual",
-    "notes": "Samruddhi access; airport; international devotee inflow"
+    "notes": "Samruddhi access; airport; international devotee inflow",
+    "unsold_months": 10,
+    "lapsed_pct": 3,
+    "rera_note": "Shirdi temple town; tight hospitality supply",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 75,
@@ -1872,7 +2242,12 @@
     "top_infra_2": "Agra-Lucknow Expy",
     "dominant_employer": "Tourism + Spiritual + Dairy",
     "catalyst_tag": "Spiritual",
-    "notes": "Vrindavan construction boom; NCR weekend catchment"
+    "notes": "Vrindavan construction boom; NCR weekend catchment",
+    "unsold_months": 12,
+    "lapsed_pct": 4,
+    "rera_note": "Mathura-Vrindavan NCR weekend catchment",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 76,
@@ -1897,7 +2272,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Education + Govt + Tourism",
     "catalyst_tag": "Content",
-    "notes": "Expressway cut commute to 2.5h; content creator migration"
+    "notes": "Expressway cut commute to 2.5h; content creator migration",
+    "unsold_months": 11,
+    "lapsed_pct": 3,
+    "rera_note": "Dehradun Sahastradhara expy-led",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 77,
@@ -1922,7 +2302,12 @@
     "top_infra_2": "Ring Road",
     "dominant_employer": "Education + Tourism + IT backoffice",
     "catalyst_tag": "Mixed",
-    "notes": "Expressway catalyst; cleanest T2; Blr spillover"
+    "notes": "Expressway catalyst; cleanest T2; Blr spillover",
+    "unsold_months": 10,
+    "lapsed_pct": 2,
+    "rera_note": "Mysuru Bogadi west; Blr spillover",
+    "confidence_band": 9.8,
+    "overall_confidence": "low"
   },
   {
     "id": 78,
@@ -1947,7 +2332,12 @@
     "top_infra_2": "Nashik-Pune corridor",
     "dominant_employer": "Wine + Mfg + SME",
     "catalyst_tag": "Manufacturing",
-    "notes": "Wine capital; expressway; Pune-Mumbai access"
+    "notes": "Wine capital; expressway; Pune-Mumbai access",
+    "unsold_months": 13,
+    "lapsed_pct": 5,
+    "rera_note": "Nashik Gangapur Rd; expressway catalyst",
+    "confidence_band": 9.8,
+    "overall_confidence": "low"
   },
   {
     "id": 79,
@@ -1972,7 +2362,12 @@
     "top_infra_2": "Asian Hwy",
     "dominant_employer": "Govt + Education + Gateway",
     "catalyst_tag": "Mixed",
-    "notes": "NE gateway; AIIMS; act-east policy tailwind"
+    "notes": "NE gateway; AIIMS; act-east policy tailwind",
+    "unsold_months": 14,
+    "lapsed_pct": 4,
+    "rera_note": "Guwahati gateway; slower absorption",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 80,
@@ -1997,7 +2392,12 @@
     "top_infra_2": "Outer Ring Road",
     "dominant_employer": "Govt + Services (emerging)",
     "catalyst_tag": "Manufacturing",
-    "notes": "Capital construction resumed 2024; high speculation; long-dated"
+    "notes": "Capital construction resumed 2024; high speculation; long-dated",
+    "unsold_months": 24,
+    "lapsed_pct": 12,
+    "rera_note": "Amaravati speculative; governance-risk-driven lapsed %",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 81,
@@ -2022,7 +2422,12 @@
     "top_infra_2": "Ahmedabad-Dholera Expy",
     "dominant_employer": "Semicon + Smart City (emerging)",
     "catalyst_tag": "Manufacturing",
-    "notes": "Tata-PSMC semicon fab approved 2024; speculative greenfield"
+    "notes": "Tata-PSMC semicon fab approved 2024; speculative greenfield",
+    "unsold_months": 20,
+    "lapsed_pct": 10,
+    "rera_note": "Dholera greenfield; speculative; builder defaults history",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   },
   {
     "id": 82,
@@ -2047,6 +2452,11 @@
     "top_infra_2": "Atal Setu + NH-66",
     "dominant_employer": "Aviation + Tourism + Hospitality",
     "catalyst_tag": "Content",
-    "notes": "Mopa airport operational; lifestyle premium; content creator belt"
+    "notes": "Mopa airport operational; lifestyle premium; content creator belt",
+    "unsold_months": 9,
+    "lapsed_pct": 2,
+    "rera_note": "North Goa Mopa airport-led premium; tight",
+    "confidence_band": 11.0,
+    "overall_confidence": "low"
   }
 ]

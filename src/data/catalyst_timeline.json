@@ -1,0 +1,254 @@
+[
+  {
+    "date": "2020-08",
+    "event": "Ram Mandir bhoomi pujan, Ayodhya",
+    "market_ids": [
+      68,
+      69
+    ],
+    "impact": "+",
+    "src": "pib"
+  },
+  {
+    "date": "2022-12",
+    "event": "Samruddhi Mahamarg opens (Nagpur-Shirdi)",
+    "market_ids": [
+      53,
+      54,
+      74,
+      78
+    ],
+    "impact": "+",
+    "src": "nhai_pmu"
+  },
+  {
+    "date": "2023-10",
+    "event": "Whitefield Purple Line operational",
+    "market_ids": [
+      11
+    ],
+    "impact": "+",
+    "src": "bmrcl"
+  },
+  {
+    "date": "2024-01",
+    "event": "Ram Mandir consecration — footfall 5x",
+    "market_ids": [
+      68,
+      69
+    ],
+    "impact": "++",
+    "src": "ayodhya_tourism"
+  },
+  {
+    "date": "2024-03",
+    "event": "MTHL (Atal Setu) opens Mumbai-Navi Mumbai",
+    "market_ids": [
+      1,
+      2,
+      3
+    ],
+    "impact": "+",
+    "src": "mmrda"
+  },
+  {
+    "date": "2024-03",
+    "event": "Dwarka Expressway operational",
+    "market_ids": [
+      15,
+      16
+    ],
+    "impact": "++",
+    "src": "nhai_pmu"
+  },
+  {
+    "date": "2024-02",
+    "event": "Tata-PSMC semiconductor fab approved, Dholera",
+    "market_ids": [
+      81
+    ],
+    "impact": "+",
+    "src": "pib"
+  },
+  {
+    "date": "2024-03",
+    "event": "Bengaluru-Mysuru Expressway operational",
+    "market_ids": [
+      77
+    ],
+    "impact": "+",
+    "src": "nhai_pmu"
+  },
+  {
+    "date": "2024-08",
+    "event": "Delhi-Dehradun Expressway opens",
+    "market_ids": [
+      76
+    ],
+    "impact": "+",
+    "src": "nhai_pmu"
+  },
+  {
+    "date": "2024-11",
+    "event": "Blackstone-Panchshil 500 MW AI DC campus announced Navi Mumbai",
+    "market_ids": [
+      3
+    ],
+    "impact": "++",
+    "src": "cbre_dc_2025"
+  },
+  {
+    "date": "2025-01",
+    "event": "Maha Kumbh Prayagraj (3x Ayodhya footfall)",
+    "market_ids": [
+      68,
+      69,
+      70
+    ],
+    "impact": "+",
+    "src": "ayodhya_tourism"
+  },
+  {
+    "date": "2025-02",
+    "event": "Reliance Jamnagar 1GW AI DC announced",
+    "market_ids": [
+      78,
+      40
+    ],
+    "impact": "+",
+    "src": "jll_dc_2025"
+  },
+  {
+    "date": "2025-06",
+    "event": "Ayodhya H1 footfall 23.82 crore (record)",
+    "market_ids": [
+      68,
+      69
+    ],
+    "impact": "+",
+    "src": "ayodhya_tourism"
+  },
+  {
+    "date": "2025-10",
+    "event": "TCS HyperVault 1GW DC plans announced",
+    "market_ids": [
+      28,
+      30,
+      3,
+      23
+    ],
+    "impact": "+",
+    "src": "cbre_dc_2025"
+  },
+  {
+    "date": "2026-01",
+    "event": "Pune Metro Line 3 (Hinjewadi-Shivajinagar) phased opening",
+    "market_ids": [
+      33,
+      37
+    ],
+    "impact": "+",
+    "src": "mmrda"
+  },
+  {
+    "date": "2026-03",
+    "event": "Noida Intl Airport Phase 1 inaugurated",
+    "market_ids": [
+      19,
+      20,
+      15
+    ],
+    "impact": "+++",
+    "src": "pmo_niairport"
+  },
+  {
+    "date": "2026-04",
+    "event": "Jewar airport commercial ops begin",
+    "market_ids": [
+      19,
+      20
+    ],
+    "impact": "++",
+    "src": "pmo_niairport"
+  },
+  {
+    "date": "2026-09",
+    "event": "Jewar international operations (planned)",
+    "market_ids": [
+      19,
+      20
+    ],
+    "impact": "+",
+    "src": "pmo_niairport"
+  },
+  {
+    "date": "2027-06",
+    "event": "CtrlS Chandan Valley 612MW DC (planned)",
+    "market_ids": [
+      23,
+      26
+    ],
+    "impact": "+",
+    "src": "cbre_dc_2025"
+  },
+  {
+    "date": "2027-12",
+    "event": "Hyderabad Metro Phase 2 (planned opening)",
+    "market_ids": [
+      23,
+      25,
+      26
+    ],
+    "impact": "+",
+    "src": "hmrl"
+  },
+  {
+    "date": "2028-04",
+    "event": "Simhastha Kumbh Mela, Ujjain",
+    "market_ids": [
+      72
+    ],
+    "impact": "++",
+    "src": "pib"
+  },
+  {
+    "date": "2028-12",
+    "event": "Ayodhya phase-2 temple complex completion",
+    "market_ids": [
+      68,
+      69
+    ],
+    "impact": "+",
+    "src": "ayodhya_tourism"
+  },
+  {
+    "date": "2029-06",
+    "event": "Suburban Rail Bengaluru Phase 1 (planned)",
+    "market_ids": [
+      9
+    ],
+    "impact": "+",
+    "src": "bmrcl"
+  },
+  {
+    "date": "2030-06",
+    "event": "Bharatmala Pkg 5 completion (target)",
+    "market_ids": [
+      17,
+      22,
+      44,
+      54
+    ],
+    "impact": "+",
+    "src": "nhai_pmu"
+  },
+  {
+    "date": "2030-12",
+    "event": "Dholera Smart City Phase 1 (target)",
+    "market_ids": [
+      81
+    ],
+    "impact": "+",
+    "src": "pib"
+  }
+]

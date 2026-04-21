@@ -1,7 +1,11 @@
 import { useState, useMemo } from 'react';
 import { RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Cell, Tooltip } from 'recharts';
-import { MapPin, Zap, Building2 } from 'lucide-react';
-import { signalBand, alphaReason, formatPsf } from '../lib/scoring';
+import { MapPin, Zap, Building2, FileText } from 'lucide-react';
+import { signalBand, formatPsf } from '../lib/scoring';
+import SourceTooltip, { ConfidenceBadge } from './SourceTooltip';
+import PeerComparison from './PeerComparison';
+
+const BAND_COLORS = { alpha: '#F5B947', saffron: '#E8934A', blue: '#6B8FB0', muted: '#8A7F6E', red: '#D63A2F' };
 
 export default function CityDeepDive({ rows }) {
   const cities = useMemo(() => {
@@ -29,7 +33,14 @@ export default function CityDeepDive({ rows }) {
   ] : [];
 
   const band = focus ? signalBand(focus.score) : null;
-  const bandColors = { alpha: '#F5B947', saffron: '#E8934A', blue: '#6B8FB0', muted: '#8A7F6E', red: '#D63A2F' };
+
+  const selectPeer = (peer) => {
+    const c = cities.find(x => x === peer.city);
+    if (c) {
+      setCity(c);
+      setSelectedMM(peer.id);
+    }
+  };
 
   return (
     <div className="fade-up">
@@ -39,11 +50,10 @@ export default function CityDeepDive({ rows }) {
           <span className="font-mono text-[10px] text-muted">{cities.length} cities · {rows.length} markets</span>
         </div>
         <h2 className="font-serif text-3xl font-semibold leading-tight">
-          Zoom into a city. Compare its micro-markets side-by-side.
+          Zoom into any market. Hover any number to see its source.
         </h2>
       </div>
 
-      {/* City selector */}
       <div className="flex flex-wrap gap-1.5 mb-6 pb-4 border-b border-border">
         {cities.map(c => (
           <button key={c} onClick={() => { setCity(c); setSelectedMM(null); }}
@@ -55,7 +65,6 @@ export default function CityDeepDive({ rows }) {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        {/* Left: micro-market list */}
         <div className="lg:col-span-1">
           <div className="flex items-center gap-2 mb-3">
             <MapPin className="w-4 h-4 text-saffron" />
@@ -72,7 +81,7 @@ export default function CityDeepDive({ rows }) {
                     ${isFocus ? 'border-saffron bg-saffron/5' : 'border-border bg-card hover:border-border/80'}`}>
                   <div className="flex items-center justify-between gap-2 mb-1">
                     <span className="font-medium text-sm truncate">{r.micro_market}</span>
-                    <span className="font-mono text-sm font-bold tabular" style={{ color: bandColors[rb.color] }}>
+                    <span className="font-mono text-sm font-bold tabular" style={{ color: BAND_COLORS[rb.color] }}>
                       {r.score.toFixed(1)}
                     </span>
                   </div>
@@ -89,51 +98,67 @@ export default function CityDeepDive({ rows }) {
           </div>
         </div>
 
-        {/* Right: Focus dossier */}
         <div className="lg:col-span-2 space-y-5">
           {focus && (
             <>
-              {/* Headline card */}
               <div className="bg-card border border-border p-6">
-                <div className="flex items-start justify-between gap-4 mb-4">
+                <div className="flex items-start justify-between gap-4 mb-4 flex-wrap">
                   <div>
-                    <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-1">
-                      Tier {focus.tier} · {focus.state} · {focus.catalyst_tag}
+                    <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-1 flex items-center gap-2">
+                      <span>Tier {focus.tier} · {focus.state} · {focus.catalyst_tag}</span>
+                      <ConfidenceBadge confidence={focus.overall_confidence === 'high' ? 'measured' : focus.overall_confidence === 'medium' ? 'interpolated' : 'estimated'} />
                     </div>
                     <h3 className="font-serif text-3xl font-semibold leading-tight">{focus.micro_market}</h3>
                     <p className="font-mono text-xs text-muted mt-1">{focus.city}</p>
                   </div>
                   <div className="text-right shrink-0">
                     <div className="font-mono text-[10px] uppercase text-muted">BHOOMI</div>
-                    <div className="font-mono text-4xl font-bold tabular" style={{ color: bandColors[band.color] }}>
+                    <div className="font-mono text-4xl font-bold tabular" style={{ color: BAND_COLORS[band.color] }}>
                       {focus.score.toFixed(1)}
                     </div>
-                    <div className="font-mono text-[10px] uppercase tracking-wider" style={{ color: bandColors[band.color] }}>
+                    <div className="font-mono text-[10px] uppercase tracking-wider" style={{ color: BAND_COLORS[band.color] }}>
                       {band.label}
                     </div>
                   </div>
                 </div>
-                <div className="grid grid-cols-3 gap-4 py-4 border-y border-border">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 py-4 border-y border-border">
                   <div>
                     <div className="font-mono text-[9px] uppercase tracking-wider text-muted">Price /sqft</div>
-                    <div className="font-serif text-xl font-semibold tabular mt-0.5">{formatPsf(focus.price_psf_inr)}</div>
+                    <SourceTooltip marketId={focus.id} field="price_psf_inr">
+                      <div className="font-serif text-xl font-semibold tabular mt-0.5">{formatPsf(focus.price_psf_inr)}</div>
+                    </SourceTooltip>
                   </div>
                   <div>
                     <div className="font-mono text-[9px] uppercase tracking-wider text-muted">5y CAGR</div>
-                    <div className="font-serif text-xl font-semibold tabular text-alpha mt-0.5">{focus.cagr_5y_pct}%</div>
+                    <SourceTooltip marketId={focus.id} field="cagr_5y_pct">
+                      <div className="font-serif text-xl font-semibold tabular text-alpha mt-0.5">{focus.cagr_5y_pct}%</div>
+                    </SourceTooltip>
                   </div>
                   <div>
-                    <div className="font-mono text-[9px] uppercase tracking-wider text-muted">Dominant Employer</div>
-                    <div className="font-serif text-sm font-medium mt-1">{focus.dominant_employer}</div>
+                    <div className="font-mono text-[9px] uppercase tracking-wider text-muted">Unsold (mo)</div>
+                    <div className={`font-serif text-xl font-semibold tabular mt-0.5 ${focus.unsold_months >= 20 ? 'text-red' : focus.unsold_months <= 10 ? 'text-green' : 'text-ink'}`}>
+                      {focus.unsold_months}
+                    </div>
+                  </div>
+                  <div>
+                    <div className="font-mono text-[9px] uppercase tracking-wider text-muted">RERA lapsed</div>
+                    <div className={`font-serif text-xl font-semibold tabular mt-0.5 ${focus.lapsed_pct >= 8 ? 'text-red' : 'text-ink'}`}>
+                      {focus.lapsed_pct}%
+                    </div>
                   </div>
                 </div>
                 <div className="pt-4 text-sm text-ink/90 leading-relaxed">
                   <Zap className="w-3.5 h-3.5 text-alpha inline mr-1" />
                   {focus.notes}
                 </div>
+                {focus.rera_note && (
+                  <div className="mt-3 pt-3 border-t border-border flex items-start gap-2 text-xs text-muted">
+                    <FileText className="w-3 h-3 shrink-0 mt-0.5 text-saffron" />
+                    <span><span className="text-saffron font-mono uppercase tracking-wider">RERA:</span> {focus.rera_note}</span>
+                  </div>
+                )}
               </div>
 
-              {/* Radar + Infra */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div className="bg-card border border-border p-5">
                   <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">Sub-Score Radar</div>
@@ -150,22 +175,18 @@ export default function CityDeepDive({ rows }) {
                 <div className="bg-card border border-border p-5">
                   <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">Active Infrastructure</div>
                   <div className="space-y-3">
-                    <div>
-                      <div className="flex items-start gap-2">
-                        <Building2 className="w-3.5 h-3.5 text-saffron shrink-0 mt-0.5" />
-                        <div>
-                          <div className="font-mono text-[9px] uppercase text-muted tracking-wider">Lead Catalyst</div>
-                          <div className="text-sm font-medium">{focus.top_infra_1}</div>
-                        </div>
+                    <div className="flex items-start gap-2">
+                      <Building2 className="w-3.5 h-3.5 text-saffron shrink-0 mt-0.5" />
+                      <div>
+                        <div className="font-mono text-[9px] uppercase text-muted tracking-wider">Lead Catalyst</div>
+                        <div className="text-sm font-medium">{focus.top_infra_1}</div>
                       </div>
                     </div>
-                    <div>
-                      <div className="flex items-start gap-2">
-                        <Building2 className="w-3.5 h-3.5 text-saffron shrink-0 mt-0.5" />
-                        <div>
-                          <div className="font-mono text-[9px] uppercase text-muted tracking-wider">Supporting</div>
-                          <div className="text-sm font-medium">{focus.top_infra_2}</div>
-                        </div>
+                    <div className="flex items-start gap-2">
+                      <Building2 className="w-3.5 h-3.5 text-saffron shrink-0 mt-0.5" />
+                      <div>
+                        <div className="font-mono text-[9px] uppercase text-muted tracking-wider">Supporting</div>
+                        <div className="text-sm font-medium">{focus.top_infra_2}</div>
                       </div>
                     </div>
                     <div className="pt-3 border-t border-border">
@@ -174,14 +195,21 @@ export default function CityDeepDive({ rows }) {
                         <div className="flex-1 h-2 bg-border overflow-hidden">
                           <div className="h-full bg-saffron" style={{ width: `${focus.infra_momentum}%` }}></div>
                         </div>
-                        <span className="font-mono text-sm tabular font-bold">{focus.infra_momentum}</span>
+                        <SourceTooltip marketId={focus.id} field="infra_momentum">
+                          <span className="font-mono text-sm tabular font-bold">{focus.infra_momentum}</span>
+                        </SourceTooltip>
                       </div>
+                    </div>
+                    <div className="pt-3 border-t border-border">
+                      <div className="font-mono text-[9px] uppercase text-muted tracking-wider mb-2">Dominant Employer</div>
+                      <div className="text-sm">{focus.dominant_employer}</div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              {/* City comparison bar */}
+              <PeerComparison row={focus} rows={rows} onSelect={selectPeer} />
+
               <div className="bg-card border border-border p-5">
                 <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">
                   BHOOMI Across {city} Micro-Markets
@@ -190,13 +218,11 @@ export default function CityDeepDive({ rows }) {
                   <BarChart data={cityRows} layout="vertical" margin={{ left: 0, right: 40 }}>
                     <XAxis type="number" domain={[0, 80]} tick={{ fill: '#8A7F6E', fontSize: 10, fontFamily: 'JetBrains Mono' }} stroke="#3A2F22" />
                     <YAxis type="category" dataKey="micro_market" width={160} tick={{ fill: '#E8DFCE', fontSize: 10 }} stroke="#3A2F22" />
-                    <Tooltip
-                      cursor={{ fill: 'rgba(232,147,74,0.08)' }}
-                      contentStyle={{ background: '#1A1511', border: '1px solid #3A2F22', fontFamily: 'JetBrains Mono', fontSize: 11 }}
-                    />
+                    <Tooltip cursor={{ fill: 'rgba(232,147,74,0.08)' }}
+                      contentStyle={{ background: '#1A1511', border: '1px solid #3A2F22', fontFamily: 'JetBrains Mono', fontSize: 11 }} />
                     <Bar dataKey="score" radius={[0, 2, 2, 0]}>
                       {cityRows.map((r, i) => (
-                        <Cell key={i} fill={bandColors[signalBand(r.score).color]} fillOpacity={r.id === focus.id ? 1 : 0.55} />
+                        <Cell key={i} fill={BAND_COLORS[signalBand(r.score).color]} fillOpacity={r.id === focus.id ? 1 : 0.55} />
                       ))}
                     </Bar>
                   </BarChart>

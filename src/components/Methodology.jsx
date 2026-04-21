@@ -1,23 +1,20 @@
-import { WEIGHTS } from '../lib/scoring';
-import { FileText, Layers, Database, AlertTriangle } from 'lucide-react';
+import sources from '../data/sources.json';
+import { FileText, Layers, Database, AlertTriangle, Check, HelpCircle, AlertCircle } from 'lucide-react';
 
 const WEIGHT_ROWS = [
   { key: 'Infra Momentum',        w: 25,  sign: '+',  note: 'Metro/RRTS/expressway/airport projects within 10km, weighted by years-to-completion' },
   { key: 'Employment Diversity',  w: 15,  sign: '+',  note: 'Share of GCC/Mfg/DC/Healthcare/Education vs pure IT. IT>55% triggers penalty' },
-  { key: 'Comfort Index',         w: 15,  sign: '+',  note: 'AQI, commute time, water security, power, healthcare beds/1000, green cover, climate' },
+  { key: 'Comfort Index',         w: 15,  sign: '+',  note: 'AQI (CPCB), commute (TomTom), water (CEEW), healthcare (NITI), green cover (FSI), climate' },
   { key: 'Affordability Headroom',w: 15,  sign: '+',  note: '(city median income × 5.5) ÷ median ₹/sqft × typical unit. Higher = more runway' },
   { key: 'New Economy Catalyst',  w: 15,  sign: '+',  note: 'DC cluster, spiritual economy, creator hub, offline retail revival, religious corridor' },
   { key: 'Historical Base Rate',  w: 10,  sign: '+',  note: '5yr and 10yr CAGR vs city and national medians' },
-  { key: 'Credit Bubble Risk',    w: 15,  sign: '−',  note: 'IT-concentration × loan-to-income × builder default history. Subtracts from score' },
+  { key: 'Credit Bubble Risk',    w: 15,  sign: '−',  note: 'IT concentration × loan-to-income × builder default history + RERA lapsed %' },
 ];
 
-const SOURCES = [
-  { cat: 'Prices & transactions', items: 'Knight Frank India Real Estate H2 2025 · NHB Residex Q3 2025 · Anarock quarterly · PropTiger DataLabs · MagicBricks PropIndex' },
-  { cat: 'Infrastructure',        items: 'NHAI project dashboard · NHSRCL · DMRC / BMRCL / HMRL / MMRDA · PIB releases · MoRTH Bharatmala · Smart Cities Mission portal' },
-  { cat: 'Jobs & income',         items: 'NASSCOM reports · Naukri JobSpeak · IBEF state reports · Census 2011 + projections · CMIE (where accessible)' },
-  { cat: 'Data centers',          items: 'CBRE India DC Report 2025 · JLL India · Anarock-Binswanger · state IT policy docs (MH/TN/TS/UP)' },
-  { cat: 'Spiritual economy',     items: 'Tourism Ministry arrivals data · Ayodhya Dev Authority · Kashi Vishwanath Trust · Ujjain Smart City releases' },
-  { cat: 'Comfort & livability',  items: 'CPCB AQI · NITI Aayog Health Index · TomTom Traffic Index · CEEW water stress · Forest Survey of India' },
+const CONFIDENCE_TIERS = [
+  { icon: Check,       color: '#6FA867', label: 'MEASURED',     desc: 'Value from a named public source (Knight Frank, NHB, CPCB, PIB, RERA, etc.)' },
+  { icon: HelpCircle,  color: '#E8934A', label: 'INTERPOLATED', desc: 'City-level value known, adjusted for micro-market' },
+  { icon: AlertCircle, color: '#8A7F6E', label: 'ESTIMATED',    desc: 'Analyst judgment from multiple signals — flagged, pending recalibration' },
 ];
 
 export default function Methodology() {
@@ -26,17 +23,17 @@ export default function Methodology() {
       <div className="mb-8">
         <div className="flex items-baseline gap-3 mb-2">
           <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-saffron">VI. Methodology</span>
-          <span className="font-mono text-[10px] text-muted">Last calibrated · April 2026</span>
+          <span className="font-mono text-[10px] text-muted">v2.0 · Last calibrated April 2026</span>
         </div>
         <h2 className="font-serif text-4xl font-semibold leading-tight">
-          Every number has a source. <span className="italic text-saffron">The math is open.</span>
+          Every number has a source. <span className="italic text-saffron">Every cell has a confidence tier.</span>
         </h2>
         <p className="font-mono text-xs text-muted mt-3 max-w-2xl">
-          Composite score, seven weighted sub-scores, one stress scenario. No black boxes. Where a precise public number wasn't available, the score is an informed estimate flagged in the row's notes.
+          v2 upgrade: cell-level sourcing, three confidence tiers, RERA supply layer, dated catalyst timeline.
+          Hover any metric in the app to see its source, date, and confidence flag.
         </p>
       </div>
 
-      {/* Formula card */}
       <section className="mb-10">
         <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">
           <Layers className="w-3 h-3" /> The Formula
@@ -54,11 +51,35 @@ export default function Methodology() {
           </div>
           <div className="mt-4 pt-4 border-t border-border font-mono text-[11px] text-muted">
             Output range: −15 to +95. Practical range observed: 25-70. All sub-scores 0-100 normalized.
+            Confidence band widens the score by ±2 (measured), ±5 (interpolated), or ±10 (estimated) per contributing field.
           </div>
         </div>
       </section>
 
-      {/* Weight table */}
+      <section className="mb-10">
+        <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">
+          <FileText className="w-3 h-3" /> Confidence Framework (NEW in v2)
+        </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          {CONFIDENCE_TIERS.map(t => {
+            const Icon = t.icon;
+            return (
+              <div key={t.label} className="bg-card border p-5" style={{ borderColor: t.color + '55' }}>
+                <div className="flex items-center gap-2 mb-2">
+                  <Icon className="w-4 h-4" style={{ color: t.color }} />
+                  <span className="font-mono text-[11px] uppercase tracking-wider font-bold" style={{ color: t.color }}>{t.label}</span>
+                </div>
+                <p className="text-xs text-ink/85 leading-relaxed">{t.desc}</p>
+              </div>
+            );
+          })}
+        </div>
+        <p className="font-mono text-[11px] text-muted mt-4 leading-relaxed">
+          Each market carries an overall confidence tier (high / medium / low) based on the share of its sub-scores in the measured tier.
+          Currently 1 market is high-confidence, 19 medium, 62 estimated-dominant — the v3 roadmap upgrades priority markets toward measured.
+        </p>
+      </section>
+
       <section className="mb-10">
         <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">
           <FileText className="w-3 h-3" /> Weight Table
@@ -87,56 +108,74 @@ export default function Methodology() {
         </div>
       </section>
 
-      {/* Stress test */}
       <section className="mb-10">
         <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-red mb-3">
-          <AlertTriangle className="w-3 h-3" /> Stress Test
+          <AlertTriangle className="w-3 h-3" /> Custom Scenarios (NEW in v2)
         </div>
         <div className="bg-red/5 border border-red/30 p-6">
-          <h3 className="font-serif text-xl font-semibold mb-3">Scenario: 30% of IT roles absorbed by AI by 2030</h3>
+          <h3 className="font-serif text-xl font-semibold mb-3">Six macro dials. Five presets. All live.</h3>
           <p className="text-sm text-ink/85 leading-relaxed mb-5">
-            Based on WEF Future of Jobs 2025 and NASSCOM productivity projections. Applied on the fly when the stress toggle is on.
+            Prior versions had a single on/off stress toggle. v2 exposes the full macro dial so you can model arbitrary scenarios:
+            IT shock (−50% to +20%), DC boom, spiritual-economy acceleration, manufacturing/PLI ramp, content-economy growth, and RBI rate moves.
           </p>
-          <div className="space-y-3">
-            <div className="flex gap-4 items-start">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-red shrink-0 pt-0.5 w-24">IT-heavy</span>
-              <span className="text-sm">employment_diversity <span className="text-red">−20</span> · credit_risk <span className="text-red">+20</span> · catalyst <span className="text-red">−10</span></span>
+          <div className="grid grid-cols-2 md:grid-cols-5 gap-2 mb-4">
+            <div className="border border-muted/50 bg-muted/10 p-2">
+              <div className="font-mono text-[9px] uppercase tracking-wider text-muted">Base</div>
+              <div className="text-xs text-ink/80 mt-1">All dials at 0</div>
             </div>
-            <div className="flex gap-4 items-start">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-saffron shrink-0 pt-0.5 w-24">Mixed-IT</span>
-              <span className="text-sm">employment_diversity <span className="text-red">−10</span> · credit_risk <span className="text-red">+10</span></span>
+            <div className="border border-red/50 bg-red/10 p-2">
+              <div className="font-mono text-[9px] uppercase tracking-wider text-red">IT −30%</div>
+              <div className="text-xs text-ink/80 mt-1">WEF/NASSCOM base case</div>
             </div>
-            <div className="flex gap-4 items-start">
-              <span className="font-mono text-[10px] uppercase tracking-wider text-green shrink-0 pt-0.5 w-24">Hedges</span>
-              <span className="text-sm">Spiritual / Offline / DC / Mfg: catalyst <span className="text-green">+8</span> · credit_risk <span className="text-green">−5</span></span>
+            <div className="border border-alpha/50 bg-alpha/10 p-2">
+              <div className="font-mono text-[9px] uppercase tracking-wider text-alpha">AI Cycle</div>
+              <div className="text-xs text-ink/80 mt-1">IT −20%, DC +35</div>
+            </div>
+            <div className="border border-saffron/50 bg-saffron/10 p-2">
+              <div className="font-mono text-[9px] uppercase tracking-wider text-saffron">Dharma</div>
+              <div className="text-xs text-ink/80 mt-1">Spiritual +40</div>
+            </div>
+            <div className="border border-green/50 bg-green/10 p-2">
+              <div className="font-mono text-[9px] uppercase tracking-wider text-green">China+1</div>
+              <div className="text-xs text-ink/80 mt-1">Mfg +35, IT −15</div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Sources */}
       <section className="mb-10">
         <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted mb-3">
-          <Database className="w-3 h-3" /> Sources
+          <Database className="w-3 h-3" /> Named Sources ({Object.keys(sources).length})
         </div>
-        <div className="space-y-3">
-          {SOURCES.map((s, i) => (
-            <div key={i} className="bg-card border border-border p-4 flex flex-col md:flex-row gap-3">
-              <div className="font-mono text-[11px] uppercase tracking-wider text-saffron shrink-0 md:w-48">{s.cat}</div>
-              <div className="text-sm text-ink/90 leading-relaxed">{s.items}</div>
-            </div>
-          ))}
+        <div className="bg-card border border-border">
+          <div className="grid grid-cols-1 md:grid-cols-2">
+            {Object.entries(sources).map(([id, s], i) => (
+              <div key={id} className={`p-4 ${i % 2 === 0 ? 'md:border-r' : ''} border-b border-border`}>
+                <div className="flex items-baseline gap-2 mb-1">
+                  <span className="font-mono text-[9px] uppercase tracking-wider text-saffron">{id}</span>
+                  {s.date && <span className="font-mono text-[9px] text-muted">· {s.date}</span>}
+                </div>
+                <div className="text-sm font-medium">{s.name}</div>
+                {s.url && (
+                  <a href={s.url} target="_blank" rel="noopener noreferrer"
+                    className="font-mono text-[10px] text-muted hover:text-saffron break-all">
+                    {s.url}
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
-      {/* Limits */}
       <section>
         <div className="bg-card border border-border p-6">
           <h3 className="font-serif text-xl font-semibold mb-3">Known limits</h3>
           <ul className="space-y-2 text-sm text-ink/85 leading-relaxed">
             <li>— BHOOMI is a <em>directional</em> alpha indicator, not an appraisal. It ranks relative attractiveness; absolute returns depend on entry timing, builder selection, and unit specifics.</li>
-            <li>— Where precise public numbers weren't available, sub-scores are informed estimates (flagged in the notes column).</li>
-            <li>— Quarterly recalibration is planned. Significant catalyst events (new airport, metro line, RRTS phase) will trigger interim updates.</li>
+            <li>— Confidence tiers are honest. "Estimated" means analyst judgment, not a measured value. Don't treat estimated scores as false precision.</li>
+            <li>— RERA supply data is most reliable for Maharashtra (MahaRERA public insolvency list) and Karnataka (ANAROCK-derived). Other states are interpolated from public reports.</li>
+            <li>— Quarterly recalibration is planned. Major catalyst events (new airport, metro line, RRTS phase) will trigger interim updates.</li>
             <li>— Credit-bubble risk is directional, not predictive of timing. A high-risk market can still grind higher for 2-3 quarters before correction.</li>
             <li>— This is educational/analytical tooling, not financial advice. Real estate is illiquid. Do your own due diligence.</li>
           </ul>

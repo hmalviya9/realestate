@@ -1,0 +1,167 @@
+{
+  "kf_h2_2025": {
+    "name": "Knight Frank India Real Estate H2 2025",
+    "url": "https://www.knightfrank.com/research/report-library/india-real-estate-office-and-residential-market-h2-2025-12597.aspx",
+    "date": "2025-12"
+  },
+  "kf_h1_2025": {
+    "name": "Knight Frank India Real Estate H1 2025",
+    "url": "https://www.knightfrank.com/research/report-library/india-real-estate-office-and-residential-market-h1-2025-12239.aspx",
+    "date": "2025-06"
+  },
+  "nhb_residex": {
+    "name": "NHB Residex Q3 2025-26",
+    "url": "https://residex.nhbonline.org.in",
+    "date": "2026-02"
+  },
+  "anarock_q3": {
+    "name": "Anarock Residential Report Q3 2025",
+    "url": "https://www.anarock.com/insights",
+    "date": "2025-10"
+  },
+  "rbi_hpi": {
+    "name": "RBI All-India House Price Index Q3 2025-26",
+    "url": "https://www.rbi.org.in/Scripts/Statistics.aspx",
+    "date": "2026-02"
+  },
+  "cbre_dc_2025": {
+    "name": "CBRE India Data Center Report 2025",
+    "url": "https://www.cbre.co.in/insights",
+    "date": "2025-09"
+  },
+  "jll_dc_2025": {
+    "name": "JLL India Data Center Market 2025",
+    "url": "https://www.jll.co.in/en/trends-and-insights",
+    "date": "2025-11"
+  },
+  "cpcb_aqi": {
+    "name": "CPCB National AQI Bulletin",
+    "url": "https://cpcb.nic.in/aqi_bulletin.php",
+    "date": "2026-04"
+  },
+  "aqi_in": {
+    "name": "aqi.in India Dashboard (real-time)",
+    "url": "https://www.aqi.in/dashboard/india",
+    "date": "2026-04"
+  },
+  "nhai_pmu": {
+    "name": "NHAI Project Monitoring Dashboard",
+    "url": "https://morth.nic.in/nhai",
+    "date": "2026-03"
+  },
+  "dmrc": {
+    "name": "Delhi Metro Rail Corporation project status",
+    "url": "https://www.delhimetrorail.com",
+    "date": "2026-03"
+  },
+  "bmrcl": {
+    "name": "Bangalore Metro Rail Corporation",
+    "url": "https://english.bmrc.co.in",
+    "date": "2026-02"
+  },
+  "hmrl": {
+    "name": "Hyderabad Metro Rail",
+    "url": "https://www.ltmetro.com",
+    "date": "2026-02"
+  },
+  "mmrda": {
+    "name": "MMRDA project dashboard",
+    "url": "https://mmrda.maharashtra.gov.in",
+    "date": "2026-03"
+  },
+  "maharera": {
+    "name": "MahaRERA project search + lapsed list",
+    "url": "https://maharera.maharashtra.gov.in",
+    "date": "2026-03"
+  },
+  "krera": {
+    "name": "Karnataka RERA",
+    "url": "https://rera.karnataka.gov.in",
+    "date": "2026-02"
+  },
+  "tnrera": {
+    "name": "Tamil Nadu RERA",
+    "url": "https://rera.tn.gov.in",
+    "date": "2026-02"
+  },
+  "upriera": {
+    "name": "UP RERA",
+    "url": "https://www.up-rera.in",
+    "date": "2026-02"
+  },
+  "hrera": {
+    "name": "Haryana RERA",
+    "url": "https://haryanarera.gov.in",
+    "date": "2026-02"
+  },
+  "nasscom_2025": {
+    "name": "NASSCOM Tech Industry Report 2025",
+    "url": "https://www.nasscom.in/knowledge-center",
+    "date": "2025-08"
+  },
+  "ibef": {
+    "name": "IBEF State Reports",
+    "url": "https://www.ibef.org/states",
+    "date": "2025-11"
+  },
+  "pib": {
+    "name": "Press Information Bureau releases",
+    "url": "https://pib.gov.in",
+    "date": "2026-03"
+  },
+  "niti_health": {
+    "name": "NITI Aayog Health Index 4.0",
+    "url": "https://www.niti.gov.in",
+    "date": "2024-07"
+  },
+  "ceew_water": {
+    "name": "CEEW Water Risk Atlas",
+    "url": "https://www.ceew.in/water",
+    "date": "2024-12"
+  },
+  "ayodhya_tourism": {
+    "name": "Ayodhya Municipal Corp + UP Tourism Board",
+    "url": "https://upgov.up.gov.in",
+    "date": "2025-11"
+  },
+  "jefferies_ayodhya": {
+    "name": "Jefferies: Ayodhya — Unlocking India's Tourism Potential",
+    "url": "https://www.jefferies.com",
+    "date": "2024-01"
+  },
+  "pmo_niairport": {
+    "name": "PMO statement: Noida Intl Airport inauguration 28-Mar-2026",
+    "url": "https://pib.gov.in",
+    "date": "2026-03"
+  },
+  "cmie": {
+    "name": "CMIE Economic Outlook",
+    "url": "https://www.cmie.com",
+    "date": "2025-12"
+  },
+  "naukri": {
+    "name": "Naukri JobSpeak Index",
+    "url": "https://www.naukri.com/jobspeak",
+    "date": "2026-03"
+  },
+  "bb_estimate": {
+    "name": "BHARAT·BHOOMI analyst estimate",
+    "url": null,
+    "date": "2026-04"
+  },
+  "cafr_wef": {
+    "name": "WEF Future of Jobs 2025",
+    "url": "https://www.weforum.org/reports",
+    "date": "2025-01"
+  },
+  "forestry": {
+    "name": "Forest Survey of India — State reports",
+    "url": "https://fsi.nic.in",
+    "date": "2024-03"
+  },
+  "tomtom": {
+    "name": "TomTom Traffic Index 2024",
+    "url": "https://www.tomtom.com/traffic-index",
+    "date": "2024-12"
+  }
+}
