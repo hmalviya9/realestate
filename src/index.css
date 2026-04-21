@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  background: #0D0B08;
+  color: #E8DFCE;
+  min-height: 100vh;
+}
+
+body {
+  font-family: 'Inter Tight', system-ui, sans-serif;
+  font-feature-settings: "ss01", "ss02", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Paper-grain noise overlay */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Ticker animation */
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: ticker 80s linear infinite;
+}
+
+/* Fade up on mount */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.5s ease-out both; }
+
+/* Subtle pulse for live indicator */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.pulse-dot { animation: pulse-dot 1.6s ease-in-out infinite; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #0D0B08; }
+::-webkit-scrollbar-thumb { background: #3A2F22; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #5A4B38; }
+
+/* Number tabular */
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Dotted background */
+.dotted-bg {
+  background-image: radial-gradient(#3A2F22 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Glowing edge for alpha cards */
+.alpha-edge {
+  box-shadow: 0 0 0 1px rgba(232, 147, 74, 0.3), 0 0 20px -5px rgba(232, 147, 74, 0.2);
+}
+.red-edge {
+  box-shadow: 0 0 0 1px rgba(214, 58, 47, 0.3), 0 0 20px -5px rgba(214, 58, 47, 0.2);
+}
